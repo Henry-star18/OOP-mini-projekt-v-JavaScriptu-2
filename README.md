@@ -1,0 +1,1 @@
+# OOP-mini-projekt-v-JavaScriptu-2
